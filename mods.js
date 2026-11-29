@@ -7669,5 +7669,111 @@ const MODS = [
       "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Nathan Drake into CJ\n\n[size=5][b][b]⚔️ Required Files[/b][/b][/size]\n⚙️ Uncharted Mod Manager → [url=https://github.com/jpthebaby/Uncharted-Nathan-Drake-Collection-PC-Mod-Manager]https://github.com/jpthebaby/Uncharted-Nathan-Drake-Collection-PC-Mod-Manager[/url]\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂Open the zip and [b]copy the CJ (Mod by Gamer JP) folder[/b] and paste it into the [b]mods\\Uncharted 1[/b] folder in the game’s root directory. [i](If there’s no mods folder, create one.)[/i][i]\n[/i]⚙️ Open the [b]Uncharted Mod Manager [/b]and [b]enable the mod[/b].\n🎮 Launch the game and enjoy playing as [b]CJ[/b] in place of Nathan Drake",
       "link": "https://www.patreon.com/gamerjp/posts/cj-replace-drake-175616417"
     }
+  },
+  {
+    "price": "premium",
+    "image": "",
+    "gallery": [
+      "screenshots/loona-goth-outfit-mod-dead-as-disco/Loona.jpg",
+      "screenshots/loona-goth-outfit-mod-dead-as-disco/vlcsnap-2026-11-27-23h06m24s353.jpg",
+      "screenshots/loona-goth-outfit-mod-dead-as-disco/vlcsnap-2026-11-27-23h07m00s586.jpg"
+    ],
+    "tags": [],
+    "features": [],
+    "install": [],
+    "size": "",
+    "requires": "",
+    "video": "",
+    "detailsFormat": "bbcode",
+    "patreonId": "176688125",
+    "title": "Loona Goth Outfit Mod - (Dead as Disco)",
+    "game": "Dead as Disco",
+    "version": "",
+    "updated": "2026-11-29",
+    "description": "⚔️ Mod Details 🎮 Add Loona into game with two new outfit version Goth v1, v2 and also NSFW to new Character slots. (Modified many changes to Loona model with lo…",
+    "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Add Loona into game with two new outfit version Goth v1, v2 and also NSFW to new Character slots. (Modified many changes to Loona model with long nails, improved physics and others)\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Install Make Charlie Bald → [url=https://www.nexusmods.com/deadasdisco/mods/1253]https://www.nexusmods.com/deadasdisco/mods/1253[/url] \nand Character Slot Loader → [url=https://www.nexusmods.com/deadasdisco/mods/965]https://www.nexusmods.com/deadasdisco/mods/965[/url] (mandatory)\n📂 [i]Extract the DogZeela folder to this location [/i][i][b]C:\\SteamLibrary\\steamapps\\common\\Dead as Disco\\Pagoda\\Content\\Paks\\~mods[/b][/i]\n⚙️ [i]If you don't see [/i][i][b]~mods[/b][/i][i] folder then create it.[/i]\n🎮 Launch game and Enjoy!!!",
+    "link": "https://www.patreon.com/gamerjp/posts/loona-goth-mod-176688125",
+    "patreon": {
+      "title": "Loona Goth Outfit Mod - (Dead as Disco)",
+      "game": "Other",
+      "version": "",
+      "updated": "2026-11-29",
+      "description": "⚔️ Mod Details 🎮 Add Loona into game with two new outfit version Goth v1, v2 and also NSFW to new Character slots. (Modified many changes to Loona model with lo…",
+      "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Add Loona into game with two new outfit version Goth v1, v2 and also NSFW to new Character slots. (Modified many changes to Loona model with long nails, improved physics and others)\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Install Make Charlie Bald → [url=https://www.nexusmods.com/deadasdisco/mods/1253]https://www.nexusmods.com/deadasdisco/mods/1253[/url] \nand Character Slot Loader → [url=https://www.nexusmods.com/deadasdisco/mods/965]https://www.nexusmods.com/deadasdisco/mods/965[/url] (mandatory)\n📂 [i]Extract the DogZeela folder to this location [/i][i][b]C:\\SteamLibrary\\steamapps\\common\\Dead as Disco\\Pagoda\\Content\\Paks\\~mods[/b][/i]\n⚙️ [i]If you don't see [/i][i][b]~mods[/b][/i][i] folder then create it.[/i]\n🎮 Launch game and Enjoy!!!",
+      "link": "https://www.patreon.com/gamerjp/posts/loona-goth-mod-176688125"
+    }
+  },
+  {
+    "price": "premium",
+    "image": "",
+    "gallery": [
+      "screenshots/yakumo-ng4-replace-hun-phantom-blade-0/yAKUMO.jpg",
+      "screenshots/yakumo-ng4-replace-hun-phantom-blade-0/vlcsnap-2026-11-28-14h40m29s900.jpg",
+      "screenshots/yakumo-ng4-replace-hun-phantom-blade-0/vlcsnap-2026-11-28-14h40m43s848.jpg",
+      "screenshots/yakumo-ng4-replace-hun-phantom-blade-0/vlcsnap-2026-11-28-14h41m03s113.jpg",
+      "screenshots/yakumo-ng4-replace-hun-phantom-blade-0/vlcsnap-2026-11-28-14h41m14s135.jpg",
+      "screenshots/yakumo-ng4-replace-hun-phantom-blade-0/vlcsnap-2026-11-28-14h41m49s489.jpg",
+      "screenshots/yakumo-ng4-replace-hun-phantom-blade-0/vlcsnap-2026-11-28-14h42m40s522.jpg",
+      "screenshots/yakumo-ng4-replace-hun-phantom-blade-0/vlcsnap-2026-11-28-14h42m46s797.jpg",
+      "screenshots/yakumo-ng4-replace-hun-phantom-blade-0/vlcsnap-2026-11-28-14h42m55s094.jpg"
+    ],
+    "tags": [],
+    "features": [],
+    "install": [],
+    "size": "",
+    "requires": "",
+    "video": "",
+    "detailsFormat": "bbcode",
+    "patreonId": "176699571",
+    "title": "Yakumo (NG4) - Replace Hun (Phantom Blade 0)",
+    "game": "Phantom Blade Zero",
+    "version": "",
+    "updated": "2026-11-29",
+    "description": "⚔️ Mod Details 🎮 Replace Hun into Yakumo from Ninja Gaiden 4 ⚔️ Installation procedure 📂 Extract the files to this location C:\\SteamLibrary\\steamapps\\common\\PBZ…",
+    "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Hun into Yakumo from Ninja Gaiden 4\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 [i]Extract the files to this location [/i][i][b]C:\\SteamLibrary\\steamapps\\common\\PBZ\\ProjectPBZ\\Content\\Paks\\~mods[/b][/i]\n⚙️ [i]If you don't see [/i][i][b]~mods[/b][/i][i] folder then create it.[/i]\n🎮 Launch game and Enjoy!!!",
+    "link": "https://www.patreon.com/gamerjp/posts/yakumo-ng4-hun-0-176699571",
+    "patreon": {
+      "title": "Yakumo (NG4) - Replace Hun (Phantom Blade 0)",
+      "game": "Other",
+      "version": "",
+      "updated": "2026-11-29",
+      "description": "⚔️ Mod Details 🎮 Replace Hun into Yakumo from Ninja Gaiden 4 ⚔️ Installation procedure 📂 Extract the files to this location C:\\SteamLibrary\\steamapps\\common\\PBZ…",
+      "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Hun into Yakumo from Ninja Gaiden 4\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 [i]Extract the files to this location [/i][i][b]C:\\SteamLibrary\\steamapps\\common\\PBZ\\ProjectPBZ\\Content\\Paks\\~mods[/b][/i]\n⚙️ [i]If you don't see [/i][i][b]~mods[/b][/i][i] folder then create it.[/i]\n🎮 Launch game and Enjoy!!!",
+      "link": "https://www.patreon.com/gamerjp/posts/yakumo-ng4-hun-0-176699571"
+    }
+  },
+  {
+    "price": "premium",
+    "image": "",
+    "gallery": [
+      "screenshots/loona-dogzeela-phantom-blade-0/Loona.jpg",
+      "screenshots/loona-dogzeela-phantom-blade-0/vlcsnap-2026-11-27-23h16m07s872.jpg",
+      "screenshots/loona-dogzeela-phantom-blade-0/vlcsnap-2026-11-29-17h05m58s980.jpg",
+      "screenshots/loona-dogzeela-phantom-blade-0/vlcsnap-2026-11-29-17h06m18s658.jpg"
+    ],
+    "tags": [],
+    "features": [],
+    "install": [],
+    "size": "",
+    "requires": "",
+    "video": "",
+    "detailsFormat": "bbcode",
+    "patreonId": "176700080",
+    "title": "Loona (DogZeela)- (Phantom Blade 0)",
+    "game": "Phantom Blade Zero",
+    "version": "",
+    "updated": "2026-11-29",
+    "description": "⚔️ Mod Details 🎮 Add Loona into Character Slot with Breast + Tail + Hair Physics ⚔️ Installation procedure 📂 Download PBZ - Outfit Framework (Mandatory) 📂 Extra…",
+    "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Add Loona into Character Slot with Breast + Tail + Hair Physics\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.nexusmods.com/phantombladezero/mods/903]PBZ - Outfit Framework[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to this location [/i][i][b]C:\\SteamLibrary\\steamapps\\common\\PBZ\\ProjectPBZ\\Content\\Paks\\~mods[/b][/i]\n⚙️ [i]If you don't see [/i][i][b]~mods[/b][/i][i] folder then create it.[/i][i]\n[/i]🎮 Launch game and Enjoy!!!\n\n😍 This mod has multiple outfits for Loona. Change her outfit into 2 Goth version and NSFW version. Also you can Toggle Eye Glow.",
+    "link": "https://www.patreon.com/gamerjp/posts/loona-dogzeela-0-176700080",
+    "patreon": {
+      "title": "Loona (DogZeela)- (Phantom Blade 0)",
+      "game": "Other",
+      "version": "",
+      "updated": "2026-11-29",
+      "description": "⚔️ Mod Details 🎮 Add Loona into Character Slot with Breast + Tail + Hair Physics ⚔️ Installation procedure 📂 Download PBZ - Outfit Framework (Mandatory) 📂 Extra…",
+      "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Add Loona into Character Slot with Breast + Tail + Hair Physics\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.nexusmods.com/phantombladezero/mods/903]PBZ - Outfit Framework[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to this location [/i][i][b]C:\\SteamLibrary\\steamapps\\common\\PBZ\\ProjectPBZ\\Content\\Paks\\~mods[/b][/i]\n⚙️ [i]If you don't see [/i][i][b]~mods[/b][/i][i] folder then create it.[/i][i]\n[/i]🎮 Launch game and Enjoy!!!\n\n😍 This mod has multiple outfits for Loona. Change her outfit into 2 Goth version and NSFW version. Also you can Toggle Eye Glow.",
+      "link": "https://www.patreon.com/gamerjp/posts/loona-dogzeela-0-176700080"
+    }
   }
 ];

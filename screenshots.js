@@ -348,6 +348,17 @@ const SCREENSHOTS = {
   "leon-red-shirt": [
     "screenshots/leon-red-shirt/cover.png"
   ],
+  "loona-dogzeela-phantom-blade-0": [
+    "screenshots/loona-dogzeela-phantom-blade-0/Loona.jpg",
+    "screenshots/loona-dogzeela-phantom-blade-0/vlcsnap-2026-11-27-23h16m07s872.jpg",
+    "screenshots/loona-dogzeela-phantom-blade-0/vlcsnap-2026-11-29-17h05m58s980.jpg",
+    "screenshots/loona-dogzeela-phantom-blade-0/vlcsnap-2026-11-29-17h06m18s658.jpg"
+  ],
+  "loona-goth-outfit-mod-dead-as-disco": [
+    "screenshots/loona-goth-outfit-mod-dead-as-disco/Loona.jpg",
+    "screenshots/loona-goth-outfit-mod-dead-as-disco/vlcsnap-2026-11-27-23h06m24s353.jpg",
+    "screenshots/loona-goth-outfit-mod-dead-as-disco/vlcsnap-2026-11-27-23h07m00s586.jpg"
+  ],
   "luffy-gear-5-mod": [
     "screenshots/luffy-gear-5-mod/pasted-20261127050421.jpg"
   ],
@@ -701,6 +712,17 @@ const SCREENSHOTS = {
   ],
   "xiangli-yao": [
     "screenshots/xiangli-yao/pasted-20261127052055.jpg"
+  ],
+  "yakumo-ng4-replace-hun-phantom-blade-0": [
+    "screenshots/yakumo-ng4-replace-hun-phantom-blade-0/vlcsnap-2026-11-28-14h40m29s900.jpg",
+    "screenshots/yakumo-ng4-replace-hun-phantom-blade-0/vlcsnap-2026-11-28-14h40m43s848.jpg",
+    "screenshots/yakumo-ng4-replace-hun-phantom-blade-0/vlcsnap-2026-11-28-14h41m03s113.jpg",
+    "screenshots/yakumo-ng4-replace-hun-phantom-blade-0/vlcsnap-2026-11-28-14h41m14s135.jpg",
+    "screenshots/yakumo-ng4-replace-hun-phantom-blade-0/vlcsnap-2026-11-28-14h41m49s489.jpg",
+    "screenshots/yakumo-ng4-replace-hun-phantom-blade-0/vlcsnap-2026-11-28-14h42m40s522.jpg",
+    "screenshots/yakumo-ng4-replace-hun-phantom-blade-0/vlcsnap-2026-11-28-14h42m46s797.jpg",
+    "screenshots/yakumo-ng4-replace-hun-phantom-blade-0/vlcsnap-2026-11-28-14h42m55s094.jpg",
+    "screenshots/yakumo-ng4-replace-hun-phantom-blade-0/yAKUMO.jpg"
   ],
   "yellow-tanjiro": [
     "screenshots/yellow-tanjiro/cover.png"
