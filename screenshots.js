@@ -377,6 +377,9 @@ const SCREENSHOTS = {
   "marvel-wolverine": [
     "screenshots/marvel-wolverine/cover.png"
   ],
+  "master-chief-pbz-outfit": [
+    "screenshots/master-chief-pbz-outfit/cover.png"
+  ],
   "messi-character-mod-replace-kratos": [
     "screenshots/messi-character-mod-replace-kratos/cover.png"
   ],
@@ -632,6 +635,9 @@ const SCREENSHOTS = {
   "sir-daniel-fortesque-replace-musashi-miyamoto": [
     "screenshots/sir-daniel-fortesque-replace-musashi-miyamoto/cover.png"
   ],
+  "snake-eyes-pbz-outfit": [
+    "screenshots/snake-eyes-pbz-outfit/cover.png"
+  ],
   "snake-eyes-replace-deacon": [
     "screenshots/snake-eyes-replace-deacon/cover.png"
   ],
@@ -640,6 +646,9 @@ const SCREENSHOTS = {
   ],
   "spider-man-mod": [
     "screenshots/spider-man-mod/pasted-20261127052136.jpg"
+  ],
+  "spider-man-pbz-outfit": [
+    "screenshots/spider-man-pbz-outfit/cover.png"
   ],
   "spider-man-replace-kratos": [
     "screenshots/spider-man-replace-kratos/pasted-20261127050900.jpg"
