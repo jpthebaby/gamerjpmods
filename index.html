@@ -175,7 +175,7 @@
              font: 700 24px Rajdhani, sans-serif; text-transform: uppercase; }
   .back { display: inline-block; margin: 24px 0 18px; color: var(--muted); text-decoration: none; font-weight: 600; }
   .back:hover { color: var(--accent); }
-  .detail { display: grid; grid-template-columns: 1.6fr 1fr; gap: 28px; align-items: start; }
+  .detail { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 28px; align-items: start; }  /* minmax: a long thumbnail row scrolls instead of squeezing the side panel */
   .shot { position: relative; aspect-ratio: 16/9; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); }
   .shot .thumb { height: 100%; aspect-ratio: auto; font-size: 34px; }
   .shot .thumb.zoom { cursor: zoom-in; }

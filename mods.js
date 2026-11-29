@@ -7775,5 +7775,104 @@ const MODS = [
       "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Add Loona into Character Slot with Breast + Tail + Hair Physics\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.nexusmods.com/phantombladezero/mods/903]PBZ - Outfit Framework[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to this location [/i][i][b]C:\\SteamLibrary\\steamapps\\common\\PBZ\\ProjectPBZ\\Content\\Paks\\~mods[/b][/i]\n⚙️ [i]If you don't see [/i][i][b]~mods[/b][/i][i] folder then create it.[/i][i]\n[/i]🎮 Launch game and Enjoy!!!\n\n😍 This mod has multiple outfits for Loona. Change her outfit into 2 Goth version and NSFW version. Also you can Toggle Eye Glow.",
       "link": "https://www.patreon.com/gamerjp/posts/loona-dogzeela-0-176700080"
     }
+  },
+  {
+    "price": "free",
+    "image": "",
+    "gallery": [
+      "screenshots/spider-man-pbz-outfit/cover.png"
+    ],
+    "tags": [],
+    "features": [],
+    "install": [],
+    "size": "",
+    "requires": "",
+    "video": "",
+    "detailsFormat": "bbcode",
+    "nexusId": "phantombladezero/1630",
+    "title": "Spider-Man - PBZ Outfit",
+    "game": "Phantom Blade Zero",
+    "version": "1.0",
+    "updated": "2026-11-29",
+    "description": "Add Spider-Man character slot to Hun's Outfit",
+    "details": "[quote][b][color=#ffff00][size=6][u]INSTALLATION PROCEDURE:[/u][/size][/color]\n<br />[/b]\n<br />[list]\n<br />[*]Download this Spider-Man mod.[/*]\n<br />[*]Install [url=https://www.nexusmods.com/phantombladezero/mods/903][b]PBZ - Outfit Framework[/b][/url][b] (Mandatory)[/b] ﻿[/*]\n<br />[*]Extract the files to this location [b][i]C:&#92;SteamLibrary&#92;steamapps&#92;common&#92;PBZ&#92;ProjectPBZ&#92;Content&#92;Paks&#92;~mods[/i][/b][/*]\n<br />[*]If you don't see ~mods folder then create it.[/*]\n<br />[*]Launch game and [b][color=#00ff00]Enjoy!!![/color][/b][/*]\n<br />[/list][/quote][b]\n<br />Feel free to share your modding ideas too.\n<br />\n<br />------------------------------------------------------------\n<br />\n<br />If you need any help, feel free to contact me.\n<br />\n<br />My Discord → [url=https://discord.gg/uBTutBA8VX]https://discord.gg/uBTutBA8VX[/url]\n<br />\n<br />Youtube → [url=https://www.youtube.com/channel/UCezpxT8MM-BtYze0aaiiNog]Gamer JP[/url][url=https://www.patreon.com/gamerjp]\n<br />[/url]\n<br />Thanks,\n<br />JP[/b]",
+    "link": "https://www.nexusmods.com/phantombladezero/mods/1630",
+    "nexus": {
+      "title": "Spider-Man - PBZ Outfit",
+      "game": "Phantom Blade Zero",
+      "version": "1.0",
+      "updated": "2026-11-29",
+      "description": "Add Spider-Man character slot to Hun's Outfit",
+      "details": "[quote][b][color=#ffff00][size=6][u]INSTALLATION PROCEDURE:[/u][/size][/color]\n<br />[/b]\n<br />[list]\n<br />[*]Download this Spider-Man mod.[/*]\n<br />[*]Install [url=https://www.nexusmods.com/phantombladezero/mods/903][b]PBZ - Outfit Framework[/b][/url][b] (Mandatory)[/b] ﻿[/*]\n<br />[*]Extract the files to this location [b][i]C:&#92;SteamLibrary&#92;steamapps&#92;common&#92;PBZ&#92;ProjectPBZ&#92;Content&#92;Paks&#92;~mods[/i][/b][/*]\n<br />[*]If you don't see ~mods folder then create it.[/*]\n<br />[*]Launch game and [b][color=#00ff00]Enjoy!!![/color][/b][/*]\n<br />[/list][/quote][b]\n<br />Feel free to share your modding ideas too.\n<br />\n<br />------------------------------------------------------------\n<br />\n<br />If you need any help, feel free to contact me.\n<br />\n<br />My Discord → [url=https://discord.gg/uBTutBA8VX]https://discord.gg/uBTutBA8VX[/url]\n<br />\n<br />Youtube → [url=https://www.youtube.com/channel/UCezpxT8MM-BtYze0aaiiNog]Gamer JP[/url][url=https://www.patreon.com/gamerjp]\n<br />[/url]\n<br />Thanks,\n<br />JP[/b]",
+      "link": "https://www.nexusmods.com/phantombladezero/mods/1630"
+    },
+    "nexusCover": "https://staticdelivery.nexusmods.com/mods/10614/images/1630/1630-1795959823-1392712647.png",
+    "nexusCoverFile": "screenshots/spider-man-pbz-outfit/cover.png"
+  },
+  {
+    "price": "free",
+    "image": "",
+    "gallery": [
+      "screenshots/master-chief-pbz-outfit/cover.png"
+    ],
+    "tags": [],
+    "features": [],
+    "install": [],
+    "size": "",
+    "requires": "",
+    "video": "",
+    "detailsFormat": "bbcode",
+    "nexusId": "phantombladezero/1628",
+    "title": "Master Chief - PBZ Outfit",
+    "game": "Phantom Blade Zero",
+    "version": "1.0",
+    "updated": "2026-11-29",
+    "description": "Add Master Chief character into Game",
+    "details": "[quote][b][color=#ffff00][size=6][u]INSTALLATION PROCEDURE:[/u][/size][/color]\n<br />[/b]\n<br />[list]\n<br />[*]Download this Master Chief mod.[/*]\n<br />[*]Install [url=https://www.nexusmods.com/phantombladezero/mods/903][b]PBZ - Outfit Framework[/b][/url][b] (Mandatory)[/b] ﻿[/*]\n<br />[*]Extract the files to this location [b][color=#00ffff][i]C:&#92;SteamLibrary&#92;steamapps&#92;common&#92;PBZ&#92;ProjectPBZ&#92;Content&#92;Paks&#92;~mods[/i][/color][/b][/*]\n<br />[*]If you don't see ~mods folder then create it.[/*]\n<br />[*]Launch game and [b][color=#00ff00]Enjoy!!![/color][/b][/*]\n<br />[/list][/quote][b]\n<br />Feel free to share your modding ideas too.\n<br />\n<br />------------------------------------------------------------\n<br />\n<br />If you need any help, feel free to contact me.\n<br />\n<br />My Discord → [url=https://discord.gg/uBTutBA8VX]https://discord.gg/uBTutBA8VX[/url]\n<br />\n<br />Youtube → [url=https://www.youtube.com/channel/UCezpxT8MM-BtYze0aaiiNog]Gamer JP[/url][url=https://www.patreon.com/gamerjp]\n<br />[/url]\n<br />Thanks,\n<br />[color=#00ff00][size=6]JP[/size][/color][/b]",
+    "link": "https://www.nexusmods.com/phantombladezero/mods/1628",
+    "nexus": {
+      "title": "Master Chief - PBZ Outfit",
+      "game": "Phantom Blade Zero",
+      "version": "1.0",
+      "updated": "2026-11-29",
+      "description": "Add Master Chief character into Game",
+      "details": "[quote][b][color=#ffff00][size=6][u]INSTALLATION PROCEDURE:[/u][/size][/color]\n<br />[/b]\n<br />[list]\n<br />[*]Download this Master Chief mod.[/*]\n<br />[*]Install [url=https://www.nexusmods.com/phantombladezero/mods/903][b]PBZ - Outfit Framework[/b][/url][b] (Mandatory)[/b] ﻿[/*]\n<br />[*]Extract the files to this location [b][color=#00ffff][i]C:&#92;SteamLibrary&#92;steamapps&#92;common&#92;PBZ&#92;ProjectPBZ&#92;Content&#92;Paks&#92;~mods[/i][/color][/b][/*]\n<br />[*]If you don't see ~mods folder then create it.[/*]\n<br />[*]Launch game and [b][color=#00ff00]Enjoy!!![/color][/b][/*]\n<br />[/list][/quote][b]\n<br />Feel free to share your modding ideas too.\n<br />\n<br />------------------------------------------------------------\n<br />\n<br />If you need any help, feel free to contact me.\n<br />\n<br />My Discord → [url=https://discord.gg/uBTutBA8VX]https://discord.gg/uBTutBA8VX[/url]\n<br />\n<br />Youtube → [url=https://www.youtube.com/channel/UCezpxT8MM-BtYze0aaiiNog]Gamer JP[/url][url=https://www.patreon.com/gamerjp]\n<br />[/url]\n<br />Thanks,\n<br />[color=#00ff00][size=6]JP[/size][/color][/b]",
+      "link": "https://www.nexusmods.com/phantombladezero/mods/1628"
+    },
+    "nexusCover": "https://staticdelivery.nexusmods.com/mods/10614/images/1628/1628-1795958488-66354330.png",
+    "nexusCoverFile": "screenshots/master-chief-pbz-outfit/cover.png"
+  },
+  {
+    "price": "free",
+    "image": "",
+    "gallery": [
+      "screenshots/snake-eyes-pbz-outfit/cover.png"
+    ],
+    "tags": [],
+    "features": [],
+    "install": [],
+    "size": "",
+    "requires": "",
+    "video": "",
+    "detailsFormat": "bbcode",
+    "nexusId": "phantombladezero/1631",
+    "title": "Snake Eyes - PBZ Outfit",
+    "game": "Phantom Blade Zero",
+    "version": "1.0",
+    "updated": "2026-11-29",
+    "description": "Add Snake Eyes character into Game",
+    "details": "[quote][b][color=#ffff00][size=6][u]INSTALLATION PROCEDURE:[/u][/size][/color]\n<br />[/b]\n<br />[list]\n<br />[*]Download this Snake Eyes mod.[/*]\n<br />[*]Install [url=https://www.nexusmods.com/phantombladezero/mods/903][b]PBZ - Outfit Framework[/b][/url][b] (Mandatory)[/b] ﻿[/*]\n<br />[*]Extract the files to this location [b][i][color=#00ffff]C:&#92;SteamLibrary&#92;steamapps&#92;common&#92;PBZ&#92;ProjectPBZ&#92;Content&#92;Paks&#92;~mods[/color][/i][/b][/*]\n<br />[*]If you don't see [color=#ff7700][b]~mods[/b][/color] folder then create it.[/*]\n<br />[*]Launch game and [b][color=#00ff00]Enjoy!!![/color][/b][/*]\n<br />[/list][/quote][b]\n<br />Feel free to share your modding ideas too.\n<br />\n<br />------------------------------------------------------------\n<br />\n<br />If you need any help, feel free to contact me.\n<br />\n<br />My Discord → [url=https://discord.gg/uBTutBA8VX]https://discord.gg/uBTutBA8VX[/url]\n<br />\n<br />Youtube → [url=https://www.youtube.com/channel/UCezpxT8MM-BtYze0aaiiNog]Gamer JP[/url][url=https://www.patreon.com/gamerjp]\n<br />[/url]\n<br />Thanks,\n<br />JP[/b]",
+    "link": "https://www.nexusmods.com/phantombladezero/mods/1631",
+    "nexus": {
+      "title": "Snake Eyes - PBZ Outfit",
+      "game": "Phantom Blade Zero",
+      "version": "1.0",
+      "updated": "2026-11-29",
+      "description": "Add Snake Eyes character into Game",
+      "details": "[quote][b][color=#ffff00][size=6][u]INSTALLATION PROCEDURE:[/u][/size][/color]\n<br />[/b]\n<br />[list]\n<br />[*]Download this Snake Eyes mod.[/*]\n<br />[*]Install [url=https://www.nexusmods.com/phantombladezero/mods/903][b]PBZ - Outfit Framework[/b][/url][b] (Mandatory)[/b] ﻿[/*]\n<br />[*]Extract the files to this location [b][i][color=#00ffff]C:&#92;SteamLibrary&#92;steamapps&#92;common&#92;PBZ&#92;ProjectPBZ&#92;Content&#92;Paks&#92;~mods[/color][/i][/b][/*]\n<br />[*]If you don't see [color=#ff7700][b]~mods[/b][/color] folder then create it.[/*]\n<br />[*]Launch game and [b][color=#00ff00]Enjoy!!![/color][/b][/*]\n<br />[/list][/quote][b]\n<br />Feel free to share your modding ideas too.\n<br />\n<br />------------------------------------------------------------\n<br />\n<br />If you need any help, feel free to contact me.\n<br />\n<br />My Discord → [url=https://discord.gg/uBTutBA8VX]https://discord.gg/uBTutBA8VX[/url]\n<br />\n<br />Youtube → [url=https://www.youtube.com/channel/UCezpxT8MM-BtYze0aaiiNog]Gamer JP[/url][url=https://www.patreon.com/gamerjp]\n<br />[/url]\n<br />Thanks,\n<br />JP[/b]",
+      "link": "https://www.nexusmods.com/phantombladezero/mods/1631"
+    },
+    "nexusCover": "https://staticdelivery.nexusmods.com/mods/10614/images/1631/1631-1795960053-1653452064.png",
+    "nexusCoverFile": "screenshots/snake-eyes-pbz-outfit/cover.png"
   }
 ];
