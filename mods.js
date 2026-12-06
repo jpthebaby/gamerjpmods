@@ -7671,7 +7671,7 @@ const MODS = [
     }
   },
   {
-    "price": "premium",
+    "price": "free",
     "image": "",
     "gallery": [
       "screenshots/loona-goth-outfit-mod-dead-as-disco/Loona.jpg",
@@ -7686,7 +7686,7 @@ const MODS = [
     "video": "",
     "detailsFormat": "bbcode",
     "patreonId": "176688125",
-    "title": "Loona Goth Outfit Mod - (Dead as Disco)",
+    "title": "Loona Goth Outfit Mod - Dead as Disco",
     "game": "Dead as Disco",
     "version": "",
     "updated": "2026-11-29",
@@ -7694,8 +7694,8 @@ const MODS = [
     "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Add Loona into game with two new outfit version Goth v1, v2 and also NSFW to new Character slots. (Modified many changes to Loona model with long nails, improved physics and others)\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Install Make Charlie Bald → [url=https://www.nexusmods.com/deadasdisco/mods/1253]https://www.nexusmods.com/deadasdisco/mods/1253[/url] \nand Character Slot Loader → [url=https://www.nexusmods.com/deadasdisco/mods/965]https://www.nexusmods.com/deadasdisco/mods/965[/url] (mandatory)\n📂 [i]Extract the DogZeela folder to this location [/i][i][b]C:\\SteamLibrary\\steamapps\\common\\Dead as Disco\\Pagoda\\Content\\Paks\\~mods[/b][/i]\n⚙️ [i]If you don't see [/i][i][b]~mods[/b][/i][i] folder then create it.[/i]\n🎮 Launch game and Enjoy!!!",
     "link": "https://www.patreon.com/gamerjp/posts/loona-goth-mod-176688125",
     "patreon": {
-      "title": "Loona Goth Outfit Mod - (Dead as Disco)",
-      "game": "Other",
+      "title": "Loona Goth Outfit Mod -",
+      "game": "Dead as Disco",
       "version": "",
       "updated": "2026-11-29",
       "description": "⚔️ Mod Details 🎮 Add Loona into game with two new outfit version Goth v1, v2 and also NSFW to new Character slots. (Modified many changes to Loona model with lo…",
@@ -7743,7 +7743,7 @@ const MODS = [
     }
   },
   {
-    "price": "premium",
+    "price": "free",
     "image": "",
     "gallery": [
       "screenshots/loona-dogzeela-phantom-blade-0/Loona.jpg",
@@ -7787,7 +7787,7 @@ const MODS = [
     "install": [],
     "size": "",
     "requires": "",
-    "video": "",
+    "video": "https://youtu.be/WTLTPxy0gnU",
     "detailsFormat": "bbcode",
     "nexusId": "phantombladezero/1630",
     "title": "Spider-Man - PBZ Outfit",
@@ -7820,7 +7820,7 @@ const MODS = [
     "install": [],
     "size": "",
     "requires": "",
-    "video": "",
+    "video": "https://youtu.be/T3q4nKAwgxw",
     "detailsFormat": "bbcode",
     "nexusId": "phantombladezero/1628",
     "title": "Master Chief - PBZ Outfit",
@@ -7853,7 +7853,7 @@ const MODS = [
     "install": [],
     "size": "",
     "requires": "",
-    "video": "",
+    "video": "https://youtu.be/IECe6YI8bVY",
     "detailsFormat": "bbcode",
     "nexusId": "phantombladezero/1631",
     "title": "Snake Eyes - PBZ Outfit",
@@ -7874,5 +7874,36 @@ const MODS = [
     },
     "nexusCover": "https://staticdelivery.nexusmods.com/mods/10614/images/1631/1631-1795960053-1653452064.png",
     "nexusCoverFile": "screenshots/snake-eyes-pbz-outfit/cover.png"
+  },
+  {
+    "price": "premium",
+    "image": "",
+    "gallery": [
+      "screenshots/goku-phantom-blade-0/Goku.jpg"
+    ],
+    "tags": [],
+    "features": [],
+    "install": [],
+    "size": "",
+    "requires": "",
+    "video": "",
+    "detailsFormat": "bbcode",
+    "patreonId": "177140523",
+    "title": "Goku - (Phantom Blade 0)",
+    "game": "Other",
+    "version": "",
+    "updated": "2026-12-03",
+    "description": "⚔️ Mod Details 🎮 Add Goku into Character Slot ⚔️ Installation procedure 📂 Download PBZ - Outfit Framework (Mandatory) 📂 Extract the files to this location C:\\St…",
+    "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Add Goku into Character Slot \n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.nexusmods.com/phantombladezero/mods/903]PBZ - Outfit Framework[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to this location [/i][i][b]C:\\SteamLibrary\\steamapps\\common\\PBZ\\ProjectPBZ\\Content\\Paks\\~mods[/b][/i]\n⚙️ [i]If you don't see [/i][i][b]~mods[/b][/i][i] folder then create it.[/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+    "link": "https://www.patreon.com/gamerjp/posts/goku-phantom-0-177140523",
+    "patreon": {
+      "title": "Goku - (Phantom Blade 0)",
+      "game": "Other",
+      "version": "",
+      "updated": "2026-12-03",
+      "description": "⚔️ Mod Details 🎮 Add Goku into Character Slot ⚔️ Installation procedure 📂 Download PBZ - Outfit Framework (Mandatory) 📂 Extract the files to this location C:\\St…",
+      "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Add Goku into Character Slot \n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.nexusmods.com/phantombladezero/mods/903]PBZ - Outfit Framework[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to this location [/i][i][b]C:\\SteamLibrary\\steamapps\\common\\PBZ\\ProjectPBZ\\Content\\Paks\\~mods[/b][/i]\n⚙️ [i]If you don't see [/i][i][b]~mods[/b][/i][i] folder then create it.[/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+      "link": "https://www.patreon.com/gamerjp/posts/goku-phantom-0-177140523"
+    }
   }
 ];

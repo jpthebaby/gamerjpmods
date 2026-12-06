@@ -243,6 +243,12 @@ const SCREENSHOTS = {
   "goku-mod": [
     "screenshots/goku-mod/pasted-20261127052206.jpg"
   ],
+  "goku-pbz-outfit": [
+    "screenshots/goku-pbz-outfit/Goku.jpg"
+  ],
+  "goku-phantom-blade-0": [
+    "screenshots/goku-phantom-blade-0/Goku.jpg"
+  ],
   "goku-ssj4-replace-akaza": [
     "screenshots/goku-ssj4-replace-akaza/cover.png"
   ],
