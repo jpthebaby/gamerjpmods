@@ -146,7 +146,25 @@
 
   /* mod page */
   /* request page */
-  .reqbtn { height: 42px; flex: none; }
+  .reqbtn, .aboutbtn { height: 42px; flex: none; }
+  .biz { display: flex; gap: 20px; align-items: center; justify-content: space-between; flex-wrap: wrap; margin: 10px 0 60px;
+         background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+  .biz h2 { font: 700 26px Rajdhani, sans-serif; text-transform: uppercase; margin: 4px 0 8px; }
+  .biz p { color: #c3c9d6; margin: 6px 0; max-width: 760px; }
+  .biz-links { display: flex; gap: 10px; flex-wrap: wrap; }
+  .biz .eyebrow { color: var(--accent2); font: 700 12px Inter, sans-serif; text-transform: uppercase; letter-spacing: .14em; }
+  .biz-dl { display: grid; grid-template-columns: max-content 1fr; gap: 12px 18px; margin: 0; max-width: 640px; font-size: 16px;
+            background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; }
+  .biz-dl dt { color: var(--muted); font-weight: 600; }
+  .biz-dl dt::after { content: " :"; }
+  .biz-dl dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+  .svc-note { margin: 16px 0 0; color: #c3c9d6; background: var(--panel); border-left: 3px solid var(--accent2); border-radius: 0 12px 12px 0; padding: 14px 16px; }
+  .svc-note a, .foot-biz a, .req-card p a { color: var(--accent2); }
+  .req-card.contact { color: inherit; text-decoration: none; display: block; }
+  .req-card.contact p { overflow-wrap: anywhere; }
+  #services { scroll-margin-top: 90px; }
+  .foot-biz { margin: 0 0 6px; color: var(--text); }
+  footer p { margin: 0; }
   .req { max-width: 980px; padding-bottom: 70px; }
   .req h2 { font: 700 26px Rajdhani, sans-serif; text-transform: uppercase; letter-spacing: .04em; margin: 44px 0 16px;
             border-left: 3px solid var(--accent); padding-left: 10px; }
@@ -224,7 +242,7 @@
                               .social { width: 36px; height: 36px; } .social svg { width: 18px; height: 18px; } .logo { font-size: 18px; }
                               .nav { width: 36px; height: 36px; font-size: 20px; } }
   @media (max-width: 700px) { header { position: static; } }  /* two-row header is too tall to pin on phones */
-  @media (max-width: 400px) { .tools { flex-wrap: wrap; } .tools input { order: 3; flex: 1 1 150px; } .reqbtn { order: 4; padding: 0 12px; }
+  @media (max-width: 400px) { .tools { flex-wrap: wrap; } .tools input { order: 3; flex: 1 1 150px; } .reqbtn { order: 4; padding: 0 12px; } .aboutbtn { order: 5; padding: 0 12px; }
                               .gbtn { flex: 1; width: auto; } }
 </style>
 </head>
@@ -244,6 +262,7 @@
         <button data-p="paid" aria-pressed="false">Premium</button>
       </div>
       <a class="btn primary reqbtn" href="#request">✉ Request Mods</a>
+      <a class="btn aboutbtn" href="#about">About</a>
     </div>
     <nav class="socials" id="socials" aria-label="Social links"></nav>
   </div>
@@ -258,10 +277,50 @@
     </div>
     <div class="grid" id="grid"></div>
     <nav class="pager" id="pager" aria-label="Pages"></nav>
+    <section class="biz" aria-labelledby="bizTitle">
+      <div>
+        <span class="eyebrow">About</span>
+        <h2 id="bizTitle">GAMER JP</h2>
+        <p>GAMER JP is a freelance game modding business. Sole proprietor: Suba Lakshmi V. Udyam registration: UDYAM-TN-34-0127679. Chengalpattu, Chennai, Tamil Nadu, India.</p>
+        <p>Custom 3D game mods and digital services. All products are digital and are delivered online as downloadable files. No physical goods are shipped.</p>
+      </div>
+      <div class="biz-links">
+        <a class="btn primary" href="#about">More about GAMER JP</a>
+        <a class="btn" href="#request">Custom services</a>
+      </div>
+    </section>
   </main>
 </div>
 
 <main class="wrap" id="modView"><a class="back" href="#">← All mods</a><article><h1>Realistic Graphic Preset v1.0 (God of War Ragnarok)</h1><p>God of War Ragnarok mod · Free download</p><img src="screenshots/realistic-graphic-preset-v1-0-god-of-war-ragnarok/cover.png" alt="Realistic Graphic Preset v1.0 (God of War Ragnarok)" style="max-width:100%;border-radius:14px"><p>This Graphic Preset will add more details to the Visuals also it adjust color correction for better clarity.</p><p><a href="https://www.nexusmods.com/godofwarragnarok/mods/69">Download</a></p></article></main>
+
+<main class="wrap req" id="aboutView" hidden>
+  <a class="back" href="#">← All mods</a>
+  <section class="req-hero">
+    <span class="eyebrow">GAMER JP</span>
+    <h1>About</h1>
+  </section>
+
+  <h2>Business details</h2>
+  <dl class="biz-dl">
+    <dt>Name</dt><dd>Gamer JP</dd>
+    <dt>Sole Proprietor</dt><dd>Suba Lakshmi V</dd>
+    <dt>Udyam Registration</dt><dd>UDYAM-TN-34-0127679</dd>
+    <dt>Location</dt><dd>Chennai, India</dd>
+  </dl>
+
+  <h2>Products and delivery</h2>
+  <div class="req-grid">
+    <div class="req-card"><span class="ico">💾</span><b>Digital only</b><p>Custom 3D game mods and digital services. All products are digital and are delivered online as downloadable files. No physical goods are shipped.</p></div>
+    <div class="req-card"><span class="ico">🛠️</span><b>Custom services</b><p>Character model swaps, outfit adaptation and rigging, mod optimisation and full custom mod packages. <a href="#request">See services</a></p></div>
+  </div>
+
+  <h2>Contact</h2>
+  <div class="req-grid">
+    <a class="req-card contact" href="https://discord.gg/uBTutBA8VX" target="_blank" rel="noopener"><span class="ico">💬</span><b>Discord</b><p>https://discord.gg/uBTutBA8VX</p></a>
+    <a class="req-card contact" href="https://www.youtube.com/@jpthehero" target="_blank" rel="noopener"><span class="ico">▶️</span><b>YouTube</b><p>https://www.youtube.com/@jpthehero</p></a>
+  </div>
+</main>
 
 <main class="wrap req" id="reqView" hidden>
   <a class="back" href="#">← All mods</a>
@@ -271,6 +330,15 @@
     <p>Want your favourite character, outfit or weapon in a game? Send your request on Discord and I'll make it for you.</p>
     <a class="btn primary big" data-discord href="#" target="_blank" rel="noopener">💬 Request on Discord</a>
   </section>
+
+  <h2 id="services">Custom Services</h2>
+  <div class="req-grid">
+    <div class="req-card"><span class="ico">🧍</span><b>Character model swap</b></div>
+    <div class="req-card"><span class="ico">👕</span><b>Outfit adaptation and rigging</b></div>
+    <div class="req-card"><span class="ico">⚙️</span><b>Mod optimisation</b></div>
+    <div class="req-card"><span class="ico">📦</span><b>Full custom mod package</b></div>
+  </div>
+  <p class="svc-note">Pricing is quoted per project based on scope. Payments are accepted through PayPal. Finished mods are delivered as a digital download link. To order, message me on <a href="https://discord.gg/uBTutBA8VX" target="_blank" rel="noopener">Discord</a> with the game and the character or outfit you want.</p>
 
   <h2>What can you request?</h2>
   <div class="req-grid">
@@ -320,7 +388,10 @@ Extra notes:</pre>
   <div class="count" id="lbCount"></div>
 </div>
 
-<footer><div class="wrap" id="foot"></div></footer>
+<footer><div class="wrap">
+  <p class="foot-biz">GAMER JP | Custom game mod services · <a href="https://discord.gg/uBTutBA8VX" target="_blank" rel="noopener">Discord</a> · <a href="https://www.youtube.com/@jpthehero" target="_blank" rel="noopener">YouTube</a></p>
+  <p id="foot"></p>
+</div></footer>
 
 <script>window.START_MOD = "realistic-graphic-preset-v1-0-god-of-war-ragnarok";</script>
 <script src="mods.js"></script>
@@ -499,7 +570,7 @@ Extra notes:</pre>
   // any filter change: back to page 1, leave a mod page if we're on one, and bring the list into view
   function filtersChanged() {
     page = 1;
-    if (location.hash.startsWith("#/") || location.hash === "#request") location.hash = "";
+    if (location.hash.startsWith("#/") || /^#(request|about)$/.test(location.hash)) location.hash = "";
     if (window.START_MOD || window.START_VIEW) {  // leave a mod's / the request page's own address
       window.START_MOD = window.START_VIEW = null; history.replaceState(null, "", "./"); route();
     }
@@ -641,14 +712,17 @@ Extra notes:</pre>
 
   function route() {
     // "#/slug" inside the app, or a mod's own page (mods/<slug>/, made at export) which sets START_MOD
-    const req = location.hash === "#request" || (!location.hash && window.START_VIEW === "request");
-    const m = !req && (MODS.find(x => "#/" + slug(x) === location.hash)
+    // #request / #about (or their own pages request/ and about/, made at export, which set START_VIEW)
+    const view = ["request", "about"].find(v => location.hash === "#" + v || (!location.hash && window.START_VIEW === v));
+    const m = !view && (MODS.find(x => "#/" + slug(x) === location.hash)
       || (!location.hash && window.START_MOD && MODS.find(x => slug(x) === window.START_MOD)));
     closeViewer();
-    $("listView").hidden = !!m || req; $("modView").hidden = !m; $("reqView").hidden = !req;
-    document.title = req ? `Request a Mod · ${SITE.name}` : m ? `${m.title} · ${SITE.name}` : SITE.name;
+    $("listView").hidden = !!m || !!view; $("modView").hidden = !m;
+    $("reqView").hidden = view !== "request"; $("aboutView").hidden = view !== "about";
+    document.title = view === "request" ? `Request a Mod · ${SITE.name}` : view === "about" ? `About · ${SITE.name}`
+      : m ? `${m.title} · ${SITE.name}` : SITE.name;
     if (m) showMod(m);
-    scrollTo(0, 0);
+    if (view === "request") $("services").scrollIntoView(); else scrollTo(0, 0);
   }
   addEventListener("hashchange", route);
 
