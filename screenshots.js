@@ -342,6 +342,9 @@ const SCREENSHOTS = {
   "jwe2-super-hero-dino-skins-part-1": [
     "screenshots/jwe2-super-hero-dino-skins-part-1/pasted-20261127050701.jpg"
   ],
+  "kakashi-hatake-pbz-outfit": [
+    "screenshots/kakashi-hatake-pbz-outfit/cover.png"
+  ],
   "kokushibo-mod": [
     "screenshots/kokushibo-mod/pasted-20261127052305.jpg"
   ],
@@ -364,6 +367,12 @@ const SCREENSHOTS = {
     "screenshots/loona-goth-outfit-mod-dead-as-disco/Loona.jpg",
     "screenshots/loona-goth-outfit-mod-dead-as-disco/vlcsnap-2026-11-27-23h06m24s353.jpg",
     "screenshots/loona-goth-outfit-mod-dead-as-disco/vlcsnap-2026-11-27-23h07m00s586.jpg"
+  ],
+  "loona-helluva-boss-replace-deacon": [
+    "screenshots/loona-helluva-boss-replace-deacon/cover.png"
+  ],
+  "loona-replace-ryu": [
+    "screenshots/loona-replace-ryu/cover.png"
   ],
   "luffy-gear-5-mod": [
     "screenshots/luffy-gear-5-mod/pasted-20261127050421.jpg"
@@ -445,6 +454,9 @@ const SCREENSHOTS = {
   ],
   "no-intro-videos": [
     "screenshots/no-intro-videos/cover.jpeg"
+  ],
+  "nude-loona-add-on-helluva-boss-csm": [
+    "screenshots/nude-loona-add-on-helluva-boss-csm/cover.png"
   ],
   "oblivion": [
     "screenshots/oblivion/pasted-20261127051833.jpg"
@@ -596,6 +608,9 @@ const SCREENSHOTS = {
   "samurai-x-mod": [
     "screenshots/samurai-x-mod/pasted-20261127052249.jpg"
   ],
+  "santa-kratos": [
+    "screenshots/santa-kratos/cover.png"
+  ],
   "sasuke-mod": [
     "screenshots/sasuke-mod/pasted-20261127052513.jpg"
   ],
@@ -668,6 +683,9 @@ const SCREENSHOTS = {
   "spyder-rhoghal-replace-grace": [
     "screenshots/spyder-rhoghal-replace-grace/pasted-20261127051234.jpg"
   ],
+  "squid-game-pink-soldier": [
+    "screenshots/squid-game-pink-soldier/cover.png"
+  ],
   "stray-save-file": [
     "screenshots/stray-save-file/cover.jpeg"
   ],
@@ -694,6 +712,9 @@ const SCREENSHOTS = {
   ],
   "tifa-replace-kratos": [
     "screenshots/tifa-replace-kratos/pasted-20261127050728.jpg"
+  ],
+  "toji-fushiguro-pbz-outfit": [
+    "screenshots/toji-fushiguro-pbz-outfit/cover.png"
   ],
   "tommy-vercetti-mod": [
     "screenshots/tommy-vercetti-mod/pasted-20261127051422.jpg"
