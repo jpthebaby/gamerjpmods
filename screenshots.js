@@ -9,6 +9,9 @@ const SCREENSHOTS = {
   "2b-outfit": [
     "screenshots/2b-outfit/cover.png"
   ],
+  "2b-replace-jet": [
+    "screenshots/2b-replace-jet/2b.jpg"
+  ],
   "ada-esil-radiru-alternate-outfit": [
     "screenshots/ada-esil-radiru-alternate-outfit/cover.png"
   ],
@@ -96,6 +99,9 @@ const SCREENSHOTS = {
   "cantarella": [
     "screenshots/cantarella/pasted-20261127051957.jpg"
   ],
+  "captain-america-replace-bulwark": [
+    "screenshots/captain-america-replace-bulwark/Captain America.jpg"
+  ],
   "chun-li": [
     "screenshots/chun-li/pasted-20261127051619.jpg"
   ],
@@ -116,6 +122,9 @@ const SCREENSHOTS = {
   ],
   "cj-replace-coen": [
     "screenshots/cj-replace-coen/cover.png"
+  ],
+  "cj-replace-kratos": [
+    "screenshots/cj-replace-kratos/pasted-20270101035700.jpg"
   ],
   "cj-replace-nathan-drake": [
     "screenshots/cj-replace-nathan-drake/pasted-20261127053733.jpg"
@@ -183,6 +192,9 @@ const SCREENSHOTS = {
   "dmc-3-vergil": [
     "screenshots/dmc-3-vergil/pasted-20261127051036.jpg"
   ],
+  "doctor-doom-replace-ironclad": [
+    "screenshots/doctor-doom-replace-ironclad/Doom.jpg"
+  ],
   "doom-girl-ada": [
     "screenshots/doom-girl-ada/cover.jpg"
   ],
@@ -203,6 +215,9 @@ const SCREENSHOTS = {
   ],
   "doom-slayer-replace-musashi-miyamoto": [
     "screenshots/doom-slayer-replace-musashi-miyamoto/cover.png"
+  ],
+  "doomsday-thor-replace-sarge": [
+    "screenshots/doomsday-thor-replace-sarge/Thor.jpg"
   ],
   "dragonsword-awakening-fmodel-usmap-for-modders": [
     "screenshots/dragonsword-awakening-fmodel-usmap-for-modders/cover.png"
@@ -234,6 +249,9 @@ const SCREENSHOTS = {
   "god-of-war-3-kratos": [
     "screenshots/god-of-war-3-kratos/pasted-20261127050510.jpg"
   ],
+  "god-of-war-3-kratos-replace-butcher": [
+    "screenshots/god-of-war-3-kratos-replace-butcher/kRATOS.jpg"
+  ],
   "god-of-war-ragnarok-mod-manager": [
     "screenshots/god-of-war-ragnarok-mod-manager/cover.png"
   ],
@@ -248,6 +266,9 @@ const SCREENSHOTS = {
   ],
   "goku-phantom-blade-0": [
     "screenshots/goku-phantom-blade-0/Goku.jpg"
+  ],
+  "goku-replace-monkey-king": [
+    "screenshots/goku-replace-monkey-king/Goku.jpg"
   ],
   "goku-ssj4-replace-akaza": [
     "screenshots/goku-ssj4-replace-akaza/cover.png"
@@ -330,6 +351,9 @@ const SCREENSHOTS = {
   "ishowspeed": [
     "screenshots/ishowspeed/pasted-20261127052736.jpg"
   ],
+  "jack-skellington-replace-kratos": [
+    "screenshots/jack-skellington-replace-kratos/pasted-20270101035724.jpg"
+  ],
   "jake-green-outfit": [
     "screenshots/jake-green-outfit/cover.png"
   ],
@@ -395,6 +419,9 @@ const SCREENSHOTS = {
   "master-chief-pbz-outfit": [
     "screenshots/master-chief-pbz-outfit/cover.png"
   ],
+  "master-chief-replace-bulwark": [
+    "screenshots/master-chief-replace-bulwark/Master Chief Mod.jpg"
+  ],
   "messi-character-mod-replace-kratos": [
     "screenshots/messi-character-mod-replace-kratos/cover.png"
   ],
@@ -415,6 +442,9 @@ const SCREENSHOTS = {
   ],
   "multi-color-anti-ock-suit": [
     "screenshots/multi-color-anti-ock-suit/cover.jpeg"
+  ],
+  "musashi-miyamoto-replace-ling": [
+    "screenshots/musashi-miyamoto-replace-ling/Musashi.jpg"
   ],
   "muzan-jackson": [
     "screenshots/muzan-jackson/cover.png"
@@ -629,6 +659,9 @@ const SCREENSHOTS = {
   "save-file-main-story": [
     "screenshots/save-file-main-story/cover.png"
   ],
+  "scorpion-replace-fireguard": [
+    "screenshots/scorpion-replace-fireguard/Scorpion.jpg"
+  ],
   "sekiro": [
     "screenshots/sekiro/pasted-20261127052621.jpg"
   ],
@@ -637,6 +670,9 @@ const SCREENSHOTS = {
   ],
   "separate-save-file-for-each-and-every-level": [
     "screenshots/separate-save-file-for-each-and-every-level/cover.jpeg"
+  ],
+  "shadow-fight-arena-mod-launcher-v1-0-pc": [
+    "screenshots/shadow-fight-arena-mod-launcher-v1-0-pc/Mod launcher 1.jpg"
   ],
   "sherry-birkin-blue-outfit": [
     "screenshots/sherry-birkin-blue-outfit/cover.png"
@@ -710,6 +746,9 @@ const SCREENSHOTS = {
   "tifa-lockhart-mod": [
     "screenshots/tifa-lockhart-mod/cover.png"
   ],
+  "tifa-outfit-mod": [
+    "screenshots/tifa-outfit-mod/pasted-20270101035639.jpg"
+  ],
   "tifa-replace-kratos": [
     "screenshots/tifa-replace-kratos/pasted-20261127050728.jpg"
   ],
@@ -739,6 +778,9 @@ const SCREENSHOTS = {
   ],
   "white-tanjiro": [
     "screenshots/white-tanjiro/cover.png"
+  ],
+  "wolverine-replace-lynx": [
+    "screenshots/wolverine-replace-lynx/WOLVERINE MOD.jpg"
   ],
   "wonder-woman-mod": [
     "screenshots/wonder-woman-mod/pasted-20261127052123.jpg"

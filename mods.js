@@ -7806,7 +7806,8 @@ const MODS = [
       "updated": "2026-11-17",
       "description": "⚔️ Mod Details 🎮 Replace Nathan Drake into CJ ⚔️ Required Files ⚙️ Uncharted Mod Manager → https://github.com/jpthebaby/Uncharted-Nathan-Drake-Collection-PC-Mod…",
       "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Nathan Drake into CJ\n\n[size=5][b][b]⚔️ Required Files[/b][/b][/size]\n⚙️ Uncharted Mod Manager → [url=https://github.com/jpthebaby/Uncharted-Nathan-Drake-Collection-PC-Mod-Manager]https://github.com/jpthebaby/Uncharted-Nathan-Drake-Collection-PC-Mod-Manager[/url]\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂Open the zip and [b]copy the CJ (Mod by Gamer JP) folder[/b] and paste it into the [b]mods\\Uncharted 1[/b] folder in the game’s root directory. [i](If there’s no mods folder, create one.)[/i][i]\n[/i]⚙️ Open the [b]Uncharted Mod Manager [/b]and [b]enable the mod[/b].\n🎮 Launch the game and enjoy playing as [b]CJ[/b] in place of Nathan Drake",
-      "link": "https://www.patreon.com/gamerjp/posts/cj-replace-drake-175616417"
+      "link": "https://www.patreon.com/gamerjp/posts/cj-replace-drake-175616417",
+      "price": "free"
     }
   },
   {
@@ -8032,7 +8033,7 @@ const MODS = [
     "detailsFormat": "bbcode",
     "patreonId": "177140523",
     "title": "Goku - (Phantom Blade 0)",
-    "game": "Other",
+    "game": "Phantom Blade Zero",
     "version": "",
     "updated": "2026-12-03",
     "description": "⚔️ Mod Details 🎮 Add Goku into Character Slot ⚔️ Installation procedure 📂 Download PBZ - Outfit Framework (Mandatory) 📂 Extract the files to this location C:\\St…",
@@ -8286,5 +8287,445 @@ const MODS = [
     "nexusCover": "https://staticdelivery.nexusmods.com/mods/6434/images/754/754-1756522127-348679822.png",
     "nexusCoverFile": "screenshots/squid-game-pink-soldier/cover.png",
     "published": "2025-08-29"
+  },
+  {
+    "price": "premium",
+    "image": "",
+    "gallery": [
+      "screenshots/doomsday-thor-replace-sarge/Thor.jpg"
+    ],
+    "tags": [],
+    "features": [],
+    "install": [],
+    "size": "",
+    "requires": "",
+    "video": "",
+    "detailsFormat": "bbcode",
+    "patreonId": "179997903",
+    "title": "Doomsday Thor - Replace Sarge",
+    "game": "Shadow Fight Arena",
+    "version": "",
+    "updated": "2026-12-31",
+    "description": "⚔️ Mod Details 🎮 Replace Sarge default outfit into Thor from Doomsday ⚔️ Installation procedure 📂 Download Shadow Fight Arena Mod Launcher (Mandatory) 📂 Extract…",
+    "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Sarge default outfit into Thor from Doomsday\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727]Shadow Fight Arena Mod Launcher[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to mods folder[/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+    "link": "https://www.patreon.com/gamerjp/posts/doomsday-thor-pc-179997903",
+    "patreon": {
+      "title": "Doomsday Thor - Replace Sarge",
+      "game": "Shadow Fight Arena",
+      "version": "",
+      "updated": "2026-12-31",
+      "description": "⚔️ Mod Details 🎮 Replace Sarge default outfit into Thor from Doomsday ⚔️ Installation procedure 📂 Download Shadow Fight Arena Mod Launcher (Mandatory) 📂 Extract…",
+      "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Sarge default outfit into Thor from Doomsday\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727]Shadow Fight Arena Mod Launcher[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to mods folder[/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+      "link": "https://www.patreon.com/gamerjp/posts/doomsday-thor-pc-179997903"
+    }
+  },
+  {
+    "price": "premium",
+    "image": "",
+    "gallery": [
+      "screenshots/doctor-doom-replace-ironclad/Doom.jpg"
+    ],
+    "tags": [],
+    "features": [],
+    "install": [],
+    "size": "",
+    "requires": "",
+    "video": "",
+    "detailsFormat": "bbcode",
+    "patreonId": "179998407",
+    "title": "Doctor Doom - Replace Ironclad",
+    "game": "Shadow Fight Arena",
+    "version": "",
+    "updated": "2026-12-31",
+    "description": "⚔️ Mod Details 🎮 Replace Ironclad default outfit into Doctor Doom ⚔️ Installation procedure 📂 Download Shadow Fight Arena Mod Launcher (Mandatory) 📂 Extract the…",
+    "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Ironclad default outfit into Doctor Doom\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727]Shadow Fight Arena Mod Launcher[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to mods folder [/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+    "link": "https://www.patreon.com/gamerjp/posts/doctor-doom-pc-179998407",
+    "patreon": {
+      "title": "Doctor Doom - Replace Ironclad",
+      "game": "Shadow Fight Arena",
+      "version": "",
+      "updated": "2026-12-31",
+      "description": "⚔️ Mod Details 🎮 Replace Ironclad default outfit into Doctor Doom ⚔️ Installation procedure 📂 Download Shadow Fight Arena Mod Launcher (Mandatory) 📂 Extract the…",
+      "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Ironclad default outfit into Doctor Doom\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727]Shadow Fight Arena Mod Launcher[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to mods folder [/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+      "link": "https://www.patreon.com/gamerjp/posts/doctor-doom-pc-179998407"
+    }
+  },
+  {
+    "price": "premium",
+    "image": "",
+    "gallery": [
+      "screenshots/god-of-war-3-kratos-replace-butcher/kRATOS.jpg"
+    ],
+    "tags": [],
+    "features": [],
+    "install": [],
+    "size": "",
+    "requires": "",
+    "video": "",
+    "detailsFormat": "bbcode",
+    "patreonId": "179998523",
+    "title": "God of War 3 Kratos - Replace Butcher",
+    "game": "Shadow Fight Arena",
+    "version": "",
+    "updated": "2026-12-31",
+    "description": "⚔️ Mod Details 🎮 Replace Butcher default outfit into Kratos ⚔️ Installation procedure 📂 Download Shadow Fight Arena Mod Launcher (Mandatory) 📂 Extract the files…",
+    "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Butcher default outfit into Kratos\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727]Shadow Fight Arena Mod Launcher[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to mods folder [/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+    "link": "https://www.patreon.com/gamerjp/posts/god-of-war-3-pc-179998523",
+    "patreon": {
+      "title": "God of War 3 Kratos - Replace Butcher",
+      "game": "Shadow Fight Arena",
+      "version": "",
+      "updated": "2026-12-31",
+      "description": "⚔️ Mod Details 🎮 Replace Butcher default outfit into Kratos ⚔️ Installation procedure 📂 Download Shadow Fight Arena Mod Launcher (Mandatory) 📂 Extract the files…",
+      "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Butcher default outfit into Kratos\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727]Shadow Fight Arena Mod Launcher[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to mods folder [/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+      "link": "https://www.patreon.com/gamerjp/posts/god-of-war-3-pc-179998523"
+    }
+  },
+  {
+    "price": "premium",
+    "image": "",
+    "gallery": [
+      "screenshots/musashi-miyamoto-replace-ling/Musashi.jpg"
+    ],
+    "tags": [],
+    "features": [],
+    "install": [],
+    "size": "",
+    "requires": "",
+    "video": "",
+    "detailsFormat": "bbcode",
+    "patreonId": "179998616",
+    "title": "Musashi Miyamoto - Replace Ling",
+    "game": "Shadow Fight Arena",
+    "version": "",
+    "updated": "2026-12-31",
+    "description": "⚔️ Mod Details 🎮 Replace Ling default outfit into Musashi Miyamoto ⚔️ Installation procedure 📂 Download Shadow Fight Arena Mod Launcher (Mandatory) 📂 Extract th…",
+    "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Ling default outfit into Musashi Miyamoto\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727]Shadow Fight Arena Mod Launcher[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to mods folder [/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+    "link": "https://www.patreon.com/gamerjp/posts/musashi-miyamoto-179998616",
+    "patreon": {
+      "title": "Musashi Miyamoto - Replace Ling",
+      "game": "Shadow Fight Arena",
+      "version": "",
+      "updated": "2026-12-31",
+      "description": "⚔️ Mod Details 🎮 Replace Ling default outfit into Musashi Miyamoto ⚔️ Installation procedure 📂 Download Shadow Fight Arena Mod Launcher (Mandatory) 📂 Extract th…",
+      "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Ling default outfit into Musashi Miyamoto\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727]Shadow Fight Arena Mod Launcher[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to mods folder [/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+      "link": "https://www.patreon.com/gamerjp/posts/musashi-miyamoto-179998616"
+    }
+  },
+  {
+    "price": "premium",
+    "image": "",
+    "gallery": [
+      "screenshots/goku-replace-monkey-king/Goku.jpg"
+    ],
+    "tags": [],
+    "features": [],
+    "install": [],
+    "size": "",
+    "requires": "",
+    "video": "",
+    "detailsFormat": "bbcode",
+    "patreonId": "179998671",
+    "title": "Goku - Replace Monkey King",
+    "game": "Shadow Fight Arena",
+    "version": "",
+    "updated": "2026-12-31",
+    "description": "⚔️ Mod Details 🎮 Replace Monkey King default outfit into Goku ⚔️ Installation procedure 📂 Download Shadow Fight Arena Mod Launcher (Mandatory) 📂 Extract the fil…",
+    "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Monkey King default outfit into Goku\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727]Shadow Fight Arena Mod Launcher[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to mods folder [/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+    "link": "https://www.patreon.com/gamerjp/posts/goku-replace-pc-179998671",
+    "patreon": {
+      "title": "Goku - Replace Monkey King",
+      "game": "Shadow Fight Arena",
+      "version": "",
+      "updated": "2026-12-31",
+      "description": "⚔️ Mod Details 🎮 Replace Monkey King default outfit into Goku ⚔️ Installation procedure 📂 Download Shadow Fight Arena Mod Launcher (Mandatory) 📂 Extract the fil…",
+      "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Monkey King default outfit into Goku\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727]Shadow Fight Arena Mod Launcher[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to mods folder [/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+      "link": "https://www.patreon.com/gamerjp/posts/goku-replace-pc-179998671"
+    }
+  },
+  {
+    "price": "premium",
+    "image": "",
+    "gallery": [
+      "screenshots/2b-replace-jet/2b.jpg"
+    ],
+    "tags": [],
+    "features": [],
+    "install": [],
+    "size": "",
+    "requires": "",
+    "video": "",
+    "detailsFormat": "bbcode",
+    "patreonId": "179999315",
+    "title": "2B - Replace Jet",
+    "game": "Shadow Fight Arena",
+    "version": "",
+    "updated": "2026-12-31",
+    "description": "⚔️ Mod Details 🎮 Replace Jet default outfit into 2B ⚔️ Installation procedure 📂 Download Shadow Fight Arena Mod Launcher (Mandatory) 📂 Extract the files to mods…",
+    "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Jet default outfit into 2B\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727]Shadow Fight Arena Mod Launcher[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to mods folder [/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+    "link": "https://www.patreon.com/gamerjp/posts/2b-replace-jet-179999315",
+    "patreon": {
+      "title": "2B - Replace Jet",
+      "game": "Shadow Fight Arena",
+      "version": "",
+      "updated": "2026-12-31",
+      "description": "⚔️ Mod Details 🎮 Replace Jet default outfit into 2B ⚔️ Installation procedure 📂 Download Shadow Fight Arena Mod Launcher (Mandatory) 📂 Extract the files to mods…",
+      "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Jet default outfit into 2B\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727]Shadow Fight Arena Mod Launcher[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to mods folder [/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+      "link": "https://www.patreon.com/gamerjp/posts/2b-replace-jet-179999315"
+    }
+  },
+  {
+    "price": "premium",
+    "image": "",
+    "gallery": [
+      "screenshots/captain-america-replace-bulwark/Captain America.jpg"
+    ],
+    "tags": [],
+    "features": [],
+    "install": [],
+    "size": "",
+    "requires": "",
+    "video": "",
+    "detailsFormat": "bbcode",
+    "patreonId": "179999397",
+    "title": "Captain America - Replace Bulwark",
+    "game": "Shadow Fight Arena",
+    "version": "",
+    "updated": "2026-12-31",
+    "description": "⚔️ Mod Details 🎮 Replace Bulwark default outfit into Captain America ⚔️ Installation procedure 📂 Download Shadow Fight Arena Mod Launcher (Mandatory) 📂 Extract …",
+    "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Bulwark default outfit into Captain America\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727]Shadow Fight Arena Mod Launcher[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to mods folder [/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+    "link": "https://www.patreon.com/gamerjp/posts/captain-america-179999397",
+    "patreon": {
+      "title": "Captain America - Replace Bulwark",
+      "game": "Shadow Fight Arena",
+      "version": "",
+      "updated": "2026-12-31",
+      "description": "⚔️ Mod Details 🎮 Replace Bulwark default outfit into Captain America ⚔️ Installation procedure 📂 Download Shadow Fight Arena Mod Launcher (Mandatory) 📂 Extract …",
+      "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Bulwark default outfit into Captain America\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727]Shadow Fight Arena Mod Launcher[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to mods folder [/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+      "link": "https://www.patreon.com/gamerjp/posts/captain-america-179999397"
+    }
+  },
+  {
+    "price": "premium",
+    "image": "",
+    "gallery": [
+      "screenshots/master-chief-replace-bulwark/Master Chief Mod.jpg"
+    ],
+    "tags": [],
+    "features": [],
+    "install": [],
+    "size": "",
+    "requires": "",
+    "video": "",
+    "detailsFormat": "bbcode",
+    "patreonId": "179999485",
+    "title": "Master Chief - Replace Bulwark",
+    "game": "Shadow Fight Arena",
+    "version": "",
+    "updated": "2026-12-31",
+    "description": "⚔️ Mod Details 🎮 Replace Bulwark default outfit into Master Chief ⚔️ Installation procedure 📂 Download Shadow Fight Arena Mod Launcher (Mandatory) 📂 Extract the…",
+    "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Bulwark default outfit into Master Chief\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727]Shadow Fight Arena Mod Launcher[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to mods folder [/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+    "link": "https://www.patreon.com/gamerjp/posts/master-chief-pc-179999485",
+    "patreon": {
+      "title": "Master Chief - Replace Bulwark",
+      "game": "Shadow Fight Arena",
+      "version": "",
+      "updated": "2026-12-31",
+      "description": "⚔️ Mod Details 🎮 Replace Bulwark default outfit into Master Chief ⚔️ Installation procedure 📂 Download Shadow Fight Arena Mod Launcher (Mandatory) 📂 Extract the…",
+      "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Bulwark default outfit into Master Chief\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727]Shadow Fight Arena Mod Launcher[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to mods folder [/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+      "link": "https://www.patreon.com/gamerjp/posts/master-chief-pc-179999485"
+    }
+  },
+  {
+    "price": "free",
+    "image": "",
+    "gallery": [
+      "screenshots/shadow-fight-arena-mod-launcher-v1-0-pc/Mod launcher 1.jpg"
+    ],
+    "tags": [],
+    "features": [],
+    "install": [],
+    "size": "",
+    "requires": "",
+    "video": "",
+    "detailsFormat": "bbcode",
+    "patreonId": "179995727",
+    "title": "Shadow Fight Arena Mod Launcher v1.0 (PC)",
+    "game": "Shadow Fight Arena",
+    "version": "",
+    "updated": "2026-12-31",
+    "description": "Happy New Year everyone! 🎉 My Shadow Fight Arena Mod Launcher for PC is here. Pick your mods, click LAUNCH GAME, and play with a new look for your heroes. ✨ FEA…",
+    "details": "Happy New Year everyone! 🎉\n\nMy Shadow Fight Arena Mod Launcher for PC is here.\n\nPick your mods, click LAUNCH GAME, and play with a new look for your heroes.\n\n✨ FEATURES\n\n• Switch each mod on or off with one click\n• Use mods for many heroes at the same time\n• See a picture and details for every mod\n• Search, sort and filter your mods\n• Choose which mod wins when two change the same hero\n• No extra programs to install\n\n📥 HOW TO USE\n\n1. Download the Mod Launcher and put it in a new folder\n2. Open it and click OPEN MODS FOLDER\n3. Copy your \".gamerjp\" mod files into that folder\n4. Click REFRESH and switch your mods on\n5. Click LAUNCH GAME\n\nAlways start the game from the launcher to play with mods. In the game, use the hero's default outfit.\n\n📌 GOOD TO KNOW\n\n• For the Steam (PC) version only\n• The launcher works with .gamerjp mods made by me\n• Mods only change how heroes look, and only you can see them\n• This is an online game, so use mods at your own risk\n• This is a fan-made tool, not an official one\n\n🚫 Please do not re-upload my launcher or mods. Share this page instead.\n\nFound a problem or want to suggest a character? Tell me in the comments or on Discord.\n\n▶ YouTube: [url=https://www.youtube.com/@jpthehero]https://www.youtube.com/@jpthehero[/url]\n\n💬 Discord: https://discord.gg/uBTutBA8VX\n\nThank you for your support!\n\nGamer JP ❤️",
+    "link": "https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727",
+    "patreon": {
+      "title": "Shadow Fight Arena Mod Launcher v1.0 (PC)",
+      "game": "Other",
+      "version": "",
+      "updated": "2026-12-31",
+      "description": "Happy New Year everyone! 🎉 My Shadow Fight Arena Mod Launcher for PC is here. Pick your mods, click LAUNCH GAME, and play with a new look for your heroes. ✨ FEA…",
+      "details": "Happy New Year everyone! 🎉\n\nMy Shadow Fight Arena Mod Launcher for PC is here.\n\nPick your mods, click LAUNCH GAME, and play with a new look for your heroes.\n\n✨ FEATURES\n\n• Switch each mod on or off with one click\n• Use mods for many heroes at the same time\n• See a picture and details for every mod\n• Search, sort and filter your mods\n• Choose which mod wins when two change the same hero\n• No extra programs to install\n\n📥 HOW TO USE\n\n1. Download the Mod Launcher and put it in a new folder\n2. Open it and click OPEN MODS FOLDER\n3. Copy your \".gamerjp\" mod files into that folder\n4. Click REFRESH and switch your mods on\n5. Click LAUNCH GAME\n\nAlways start the game from the launcher to play with mods. In the game, use the hero's default outfit.\n\n📌 GOOD TO KNOW\n\n• For the Steam (PC) version only\n• The launcher works with .gamerjp mods made by me\n• Mods only change how heroes look, and only you can see them\n• This is an online game, so use mods at your own risk\n• This is a fan-made tool, not an official one\n\n🚫 Please do not re-upload my launcher or mods. Share this page instead.\n\nFound a problem or want to suggest a character? Tell me in the comments or on Discord.\n\n▶ YouTube: [url=https://www.youtube.com/@jpthehero]https://www.youtube.com/@jpthehero[/url]\n\n💬 Discord: https://discord.gg/uBTutBA8VX\n\nThank you for your support!\n\nGamer JP ❤️",
+      "link": "https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727",
+      "price": "free"
+    }
+  },
+  {
+    "price": "free",
+    "image": "",
+    "gallery": [
+      "screenshots/wolverine-replace-lynx/WOLVERINE MOD.jpg"
+    ],
+    "tags": [],
+    "features": [],
+    "install": [],
+    "size": "",
+    "requires": "",
+    "video": "",
+    "detailsFormat": "bbcode",
+    "patreonId": "179996786",
+    "title": "Wolverine - Replace Lynx",
+    "game": "Shadow Fight Arena",
+    "version": "",
+    "updated": "2026-12-31",
+    "description": "⚔️ Mod Details 🎮 Replace Lynx default outfit into Wolverine ⚔️ Installation procedure 📂 Download Shadow Fight Arena Mod Launcher (Mandatory) 📂 Extract the files…",
+    "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Lynx default outfit into Wolverine\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727]Shadow Fight Arena Mod Launcher[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to mods folder [/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+    "link": "https://www.patreon.com/gamerjp/posts/wolverine-lynx-179996786",
+    "patreon": {
+      "title": "Wolverine - Replace Lynx",
+      "game": "Shadow Fight Arena",
+      "version": "",
+      "updated": "2026-12-31",
+      "description": "⚔️ Mod Details 🎮 Replace Lynx default outfit into Wolverine ⚔️ Installation procedure 📂 Download Shadow Fight Arena Mod Launcher (Mandatory) 📂 Extract the files…",
+      "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Lynx default outfit into Wolverine\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727]Shadow Fight Arena Mod Launcher[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to mods folder [/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+      "link": "https://www.patreon.com/gamerjp/posts/wolverine-lynx-179996786",
+      "price": "free"
+    }
+  },
+  {
+    "price": "free",
+    "image": "",
+    "gallery": [
+      "screenshots/scorpion-replace-fireguard/Scorpion.jpg"
+    ],
+    "tags": [],
+    "features": [],
+    "install": [],
+    "size": "",
+    "requires": "",
+    "video": "",
+    "detailsFormat": "bbcode",
+    "patreonId": "179998960",
+    "title": "Scorpion - Replace Fireguard",
+    "game": "Shadow Fight Arena",
+    "version": "",
+    "updated": "2026-12-31",
+    "description": "⚔️ Mod Details 🎮 Replace Fireguard default outfit into Scorpion ⚔️ Installation procedure 📂 Download Shadow Fight Arena Mod Launcher (Mandatory) 📂 Extract the f…",
+    "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Fireguard default outfit into Scorpion\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727]Shadow Fight Arena Mod Launcher[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to mods folder [/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+    "link": "https://www.patreon.com/gamerjp/posts/scorpion-replace-179998960",
+    "patreon": {
+      "title": "Scorpion - Replace Fireguard",
+      "game": "Shadow Fight Arena",
+      "version": "",
+      "updated": "2026-12-31",
+      "description": "⚔️ Mod Details 🎮 Replace Fireguard default outfit into Scorpion ⚔️ Installation procedure 📂 Download Shadow Fight Arena Mod Launcher (Mandatory) 📂 Extract the f…",
+      "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Fireguard default outfit into Scorpion\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂 Download [b][url=https://www.patreon.com/gamerjp/posts/shadow-fight-mod-179995727]Shadow Fight Arena Mod Launcher[/url][/b][b] (Mandatory)[/b]\n📂 [i]Extract the files to mods folder [/i][i]\n[/i]🎮 Launch game and Enjoy!!!",
+      "link": "https://www.patreon.com/gamerjp/posts/scorpion-replace-179998960",
+      "price": "free"
+    }
+  },
+  {
+    "price": "free",
+    "image": "",
+    "gallery": [
+      "screenshots/tifa-outfit-mod/pasted-20270101035639.jpg"
+    ],
+    "tags": [],
+    "features": [],
+    "install": [],
+    "size": "",
+    "requires": "",
+    "video": "",
+    "detailsFormat": "bbcode",
+    "patreonId": "142078811",
+    "title": "Tifa Outfit Mod",
+    "game": "Silent Hill f",
+    "version": "",
+    "updated": "2025-10-26",
+    "description": "You can have access to DOWNLOAD this mod file. Change Hinako School Outfit into Tifa Outfit. This outfit will work for both versions. (Normal Hina and Monster H…",
+    "details": "[b]You can have access to DOWNLOAD this mod file.[/b]\n\n[list][*]Change Hinako School Outfit into Tifa Outfit.\n\n[/*][*]This outfit will work for both versions. (Normal Hina and Monster Hina)\n\n[/*][*]Also you can download this mod from the below site too.\nTifa Outfit Mod → [url=https://ayakamods.cc/mods/tifa-outfit-mod.1242/]https://ayakamods.cc/mods/tifa-outfit-mod.1242/[/url]\n\n[/*][/list][url=https://youtu.be/jYF_On5s8cI]Showcase Video[/url]",
+    "link": "https://www.patreon.com/gamerjp/posts/tifa-outfit-mod-142078811",
+    "patreon": {
+      "title": "Tifa Outfit Mod",
+      "game": "Silent Hill f",
+      "version": "",
+      "updated": "2025-10-26",
+      "description": "You can have access to DOWNLOAD this mod file. Change Hinako School Outfit into Tifa Outfit. This outfit will work for both versions. (Normal Hina and Monster H…",
+      "details": "[b]You can have access to DOWNLOAD this mod file.[/b]\n\n[list][*]Change Hinako School Outfit into Tifa Outfit.\n\n[/*][*]This outfit will work for both versions. (Normal Hina and Monster Hina)\n\n[/*][*]Also you can download this mod from the below site too.\nTifa Outfit Mod → [url=https://ayakamods.cc/mods/tifa-outfit-mod.1242/]https://ayakamods.cc/mods/tifa-outfit-mod.1242/[/url]\n\n[/*][/list][url=https://youtu.be/jYF_On5s8cI]Showcase Video[/url]",
+      "link": "https://www.patreon.com/gamerjp/posts/tifa-outfit-mod-142078811",
+      "price": "free"
+    }
+  },
+  {
+    "price": "free",
+    "image": "",
+    "gallery": [
+      "screenshots/cj-replace-kratos/pasted-20270101035700.jpg"
+    ],
+    "tags": [],
+    "features": [],
+    "install": [],
+    "size": "",
+    "requires": "",
+    "video": "",
+    "detailsFormat": "bbcode",
+    "patreonId": "173373134",
+    "title": "CJ - Replace Kratos",
+    "game": "God of War III",
+    "version": "",
+    "updated": "2026-10-25",
+    "description": "⚔️ Mod Details 🎮 Replace Kratos into CJ ⚔️ Installation procedure 📂Open the zip and copy the CJ (Mod by Gamer JP) folder and paste it into the mods folder in th…",
+    "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Kratos into CJ\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂Open the zip and [b]copy the CJ (Mod by Gamer JP) folder[/b] and paste it into the [b]mods[/b] folder in the game’s root directory. [i](If there’s no mods folder, create one.)[/i][i]\n[/i]⚙️ Open the [b]game launcher[/b], go to the [b]Mods[/b] section, and [b]enable the mod[/b].\n🎮 Launch the game and enjoy playing as [b]CJ[/b] in place of Kratos\n\nMod Download Link → [url=https://gamebanana.com/mods/731991]https://gamebanana.com/mods/731991[/url]",
+    "link": "https://www.patreon.com/gamerjp/posts/cj-replace-god-173373134",
+    "patreon": {
+      "title": "CJ - Replace Kratos",
+      "game": "God of War III",
+      "version": "",
+      "updated": "2026-10-25",
+      "description": "⚔️ Mod Details 🎮 Replace Kratos into CJ ⚔️ Installation procedure 📂Open the zip and copy the CJ (Mod by Gamer JP) folder and paste it into the mods folder in th…",
+      "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Kratos into CJ\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂Open the zip and [b]copy the CJ (Mod by Gamer JP) folder[/b] and paste it into the [b]mods[/b] folder in the game’s root directory. [i](If there’s no mods folder, create one.)[/i][i]\n[/i]⚙️ Open the [b]game launcher[/b], go to the [b]Mods[/b] section, and [b]enable the mod[/b].\n🎮 Launch the game and enjoy playing as [b]CJ[/b] in place of Kratos\n\nMod Download Link → [url=https://gamebanana.com/mods/731991]https://gamebanana.com/mods/731991[/url]",
+      "link": "https://www.patreon.com/gamerjp/posts/cj-replace-god-173373134",
+      "price": "free"
+    }
+  },
+  {
+    "price": "free",
+    "image": "",
+    "gallery": [
+      "screenshots/jack-skellington-replace-kratos/pasted-20270101035724.jpg"
+    ],
+    "tags": [],
+    "features": [],
+    "install": [],
+    "size": "",
+    "requires": "",
+    "video": "",
+    "detailsFormat": "bbcode",
+    "patreonId": "175382473",
+    "title": "Jack Skellington - Replace Kratos",
+    "game": "God of War III",
+    "version": "",
+    "updated": "2026-11-15",
+    "description": "⚔️ Mod Details 🎮 Replace Kratos into MK3 Scorpion ⚔️ Installation procedure 📂Open the zip and copy the Jack Skellington (Mod by Gamer JP) folder and paste it in…",
+    "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Kratos into MK3 Scorpion\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂Open the zip and [b]copy the Jack Skellington (Mod by Gamer JP) folder[/b] and paste it into the [b]mods[/b] folder in the game’s root directory. [i](If there’s no mods folder, create one.)[/i][i]\n[/i]⚙️ Open the [b]game launcher[/b], go to the [b]Mods[/b] section, and [b]enable the mod[/b].\n🎮 Launch the game and enjoy playing as [b]Jack Skellington[/b] in place of Kratos\n\nMod Link → [url=https://gamebanana.com/mods/740949]https://gamebanana.com/mods/740949[/url]",
+    "link": "https://www.patreon.com/gamerjp/posts/jack-skellington-175382473",
+    "patreon": {
+      "title": "Jack Skellington - Replace Kratos",
+      "game": "God of War III",
+      "version": "",
+      "updated": "2026-11-15",
+      "description": "⚔️ Mod Details 🎮 Replace Kratos into MK3 Scorpion ⚔️ Installation procedure 📂Open the zip and copy the Jack Skellington (Mod by Gamer JP) folder and paste it in…",
+      "details": "[size=5][b][b]⚔️ Mod Details[/b][/b][/size]\n🎮 Replace Kratos into MK3 Scorpion\n\n[size=5][b][b]⚔️ Installation procedure[/b][/b][/size]\n📂Open the zip and [b]copy the Jack Skellington (Mod by Gamer JP) folder[/b] and paste it into the [b]mods[/b] folder in the game’s root directory. [i](If there’s no mods folder, create one.)[/i][i]\n[/i]⚙️ Open the [b]game launcher[/b], go to the [b]Mods[/b] section, and [b]enable the mod[/b].\n🎮 Launch the game and enjoy playing as [b]Jack Skellington[/b] in place of Kratos\n\nMod Link → [url=https://gamebanana.com/mods/740949]https://gamebanana.com/mods/740949[/url]",
+      "link": "https://www.patreon.com/gamerjp/posts/jack-skellington-175382473",
+      "price": "free"
+    }
   }
 ];
